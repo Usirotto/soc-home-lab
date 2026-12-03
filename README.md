@@ -13,7 +13,7 @@ SOC / Blue Team öğrenme portföyüm. Aralık 2026'dan itibaren haftalık bir p
 
 - Ana makine: Windows 11, 32 GB RAM
 - VirtualBox üzerinde Ubuntu Desktop sanal makine
-- "temiz" adlı snapshot aldım; bir dosyayı silip snapshot'a dönerek geri geldiğini [doğruladım / henüz denemedim]
+- "temiz" adlı snapshot aldım; bir dosyayı silip snapshot'a dönerek geri geldiğini doğruladım.
 - TryHackMe: Linux Fundamentals Part 1 tamamlandı
 
 ## Etik
