@@ -16,8 +16,6 @@ SOC / Blue Team öğrenme portföyüm. Aralık 2026'dan itibaren haftalık bir p
 - "temiz" adlı snapshot aldım; bir dosyayı silip snapshot'a dönerek geri geldiğini [doğruladım / henüz denemedim]
 - TryHackMe: Linux Fundamentals Part 1 tamamlandı
 
-**Yapamadığım / açık kalan:** [varsa yaz, yoksa satırı sil]
-
 ## Etik
 
 Tüm çalışmalar yalnızca bana ait izole sanal makinelerde veya eğitim platformlarında (TryHackMe, OverTheWire) yapılır.
